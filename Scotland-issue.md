@@ -3,7 +3,7 @@ The system is created composing crazy river (easy version) with a stormy weather
 The stormy weather is described as a an automaton wich models a sawtooth or a sinusoidal function.
  
 Here a graphical representation
-![Image of representation](https://github.com/NicolaDes/ariadneExample/blob/master/.images/scottland_issue/scottland_issue.png)
+![Image of representation](https://github.com/NicolaDes/ariadneExample/blob/master/.images/scotland_issue/scotland_issue.png)
 ## Tanks
 *Tanks automaton* presents 2 tanks wich can overflow indipendently. If the first tank overflow water, the excedeed water go on tank number 2. If tank number 2 goes in overflow the excedeed water is lost. There is a third tank wich takes a costant flow from each of 2 tanks and purify it. It must garantee a minimal level of water to purify water.
 ![Image of tanks automaton](https://github.com/NicolaDes/ariadneExample/blob/master/.images/scottland_issue/tanks_automaton.png)
