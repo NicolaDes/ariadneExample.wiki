@@ -17,17 +17,10 @@ The image below took from the websites: http://www.greatlakes-seaway.com/en/seaw
 
 # States
 
-
-          TRANSITION TABLE
-          --------------------
-                S0	S1  S2  S3		
-          --------------------
-          a |  S1   -  S3   -	
-          b |  S2  S3  -    -	
-          c |  -   S0  -   S2
-          d |  -   -   S0  S1
-  
-
-
-
+|   | S0 | S1 | S2 | S3 | 
+|---|----|----|----|----|
+| a | S1 | -  | S3 | - |
+| b | S2 | S3 | -  | - |
+| d | -  | S0 | - | S2 |
+| e | -  | -  | S0 | S1 |
  
