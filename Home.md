@@ -1,1 +1,1 @@
-Welcome to the ariadneExample wiki!
+A set of automaton examples using ariadne framework.
