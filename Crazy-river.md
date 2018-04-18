@@ -6,7 +6,7 @@ The real system has a lot of tanks, thus we simplified the automaton wich descri
 ![crazy river view](https://github.com/NicolaDes/ariadneExample/tree/master/.images/crazy_river.png)
 ### Tanks:
 Tanks automaton presents 3 tanks wich can overflow indipendently. If the first tank overflow water, the excedeed water go on tank number 2, viceversa for tanks number 2. If tank number 2 goes in overflow the excedeed water is lost. There is a fourth tank wich takes a costant flow from each of 3 tanks and purify it. It must garantee a minimal level of water to purify water.
-![crazy river view](https://github.com/NicolaDes/ariadneExample/tree/master/.images/automaton.png)
+![crazy river view](https://github.com/NicolaDes/ariadneExample/tree/master/.images/crazy_river_hard/automaton.png)
 ### State description:
 $S_0$ := overflow nowhere 
 
