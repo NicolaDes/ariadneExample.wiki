@@ -42,6 +42,9 @@ The valve has a variable (a) wich describes opening and closing states used by c
 ## Semplified crazy river
 To semplify the execution the third tank is deleted and a time calculation is added:
 
+### Automaton description:
+![crazy river view](https://github.com/NicolaDes/ariadneExample/blob/master/.images/crazy_river_easy/automaton.png)
+
 ### State description
 $S_0$ := overflow nowhere
 $S_1$ := overflow only on first tank
