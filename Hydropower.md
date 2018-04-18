@@ -2,7 +2,8 @@
 Here a hydroelectric power plant wich accumulate energy from a turbin located downstream of a dam. This energy is used by a city wich is described as a dummy automaton (saw tooth simulation).
  
 Here a graphical representation
-![Image of representation](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/hydropower.png)
+![Image of representation](https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Hydroelectric_dam.svg/2000px-Hydroelectric_dam.svg.png)
+Image taken from [here](https://commons.wikimedia.org/wiki/File:Hydroelectric_dam.svg)
 ## Tanks
 *Tanks automaton* presents 5 variables:
 - *l* the first water tank (as lake)
