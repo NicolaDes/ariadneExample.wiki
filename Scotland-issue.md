@@ -1,4 +1,4 @@
-# Scottland issue
+# Scotland issue
 The system is created composing crazy river (easy version) with a stormy weather.
 The stormy weather is described as a an automaton wich models a sawtooth or a sinusoidal function.
  
