@@ -16,11 +16,5 @@ The image below took from the websites: http://www.greatlakes-seaway.com/en/seaw
 
 
 # States
+![Image of tank model](https://github.com/NicolaDes/ariadneExample/blob/kondor/lock_system/tank.png)
 
-|   | S0 | S1 | S2 | S3 | 
-|---|----|----|----|----|
-| a | S1 | -  | S3 | - |
-| b | S2 | S3 | -  | - |
-| d | -  | S0 | - | S2 |
-| e | -  | -  | S0 | S1 |
- 
