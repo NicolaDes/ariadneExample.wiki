@@ -1,6 +1,6 @@
 # Lock_System
 
-### Work_in_Progress not yet developed in the right manner.
+### Work_in_Progress (code-not yet fully developed).
 
 This system represent a Lock system in which a boat try to overcome the different water level of a river.
 We oversimplified on purpose the model in order to grasp the general idea and to get the right analysis.
@@ -18,7 +18,7 @@ The image below took from the websites: http://www.greatlakes-seaway.com/en/seaw
 # Automaton
 
 This location represent the dynamics of the lock. It is constructed with a pump to increase the water level in order to reach the higher river level so the boat could tackle with the difference in water level and continue to navigate.
-Secondly has a  small output to empy the lock and be ready for the next boat.
+Secondly has a  small output to empty the lock and be ready for the next boat.
 
 
 ![Image of tank model](https://github.com/NicolaDes/ariadneExample/blob/kondor/lock_system/tank.png)
