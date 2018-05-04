@@ -10,3 +10,16 @@ Image taken from [here](https://commons.wikimedia.org/wiki/File:Hydroelectric_da
 - *p* the energy tank (as power)
 - *a* the pump valve aperture
 - *b* is the consumption of energy by city
+
+## Hybrid automaton description
+### Dig and mill description
+![Dig and mill](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/dig_mill.png)
+ where
+- *alpha* is the outlet section area
+- *beta* is the input section area
+- *psi* is a costant calculated following the famous relation formula: [psi = rho * eta * h * g](https://en.wikipedia.org/wiki/Hydropower)
+### City Description
+![City automaton](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/city.png)
+
+### Hydropower system
+![Hydropower automaton](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/hydropower.png)
