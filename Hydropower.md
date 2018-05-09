@@ -13,13 +13,16 @@ Image taken from [here](https://commons.wikimedia.org/wiki/File:Hydroelectric_da
 
 ## Hybrid automaton description
 ### Dig and mill description
-![Dig and mill](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/dig_mill.png)
+![Dig and mill](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/hydropower.png)
  where
 - *alpha* is the outlet section area
 - *beta* is the input section area
 - *psi* is a costant calculated following the famous relation formula: [psi = rho * eta * h * g](https://en.wikipedia.org/wiki/Hydropower)
-### City Description
-![City automaton](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/city.png)
+### City Description linear
+![City automaton](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/hydropower_city.png)
 
-### Hydropower system
-![Hydropower automaton](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/hydropower.png)
+### City Description self looped
+![City automaton](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/hydropower_city_self_loop.png)
+
+### Hydropower controller
+![Hydropower automaton](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/hydropower_controller.png)
