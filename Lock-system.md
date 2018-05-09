@@ -17,13 +17,14 @@ The image below took from the websites: http://www.greatlakes-seaway.com/en/seaw
 
 # Automaton
 
-This location represent the dynamics of the lock. It is constructed with a pump to increase the water level in order to reach the higher river level so the boat could tackle with the difference in water level and continue to navigate.
+This location represent the dynamics of the lock. It is constructed with a pump to increase the water level in order to reach the higher river level so the boat could tackle the difference in water level and continue to navigate.
 Secondly has a  small output to empty the lock and be ready for the next boat.
 
 
 ![Image of tank model](https://github.com/NicolaDes/ariadneExample/blob/master/.images/lock_system/lock_system.png)
 
 This is the control model that has to deal with the valve so can pump the water to increase the water level.
+This controller has been built with a proportional controller.
 
 ![Image of tank model](https://github.com/NicolaDes/ariadneExample/blob/master/.images/lock_system/controller_lock_system.png)
 
