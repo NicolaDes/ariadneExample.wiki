@@ -7,7 +7,7 @@ Here a graphical representation
 
 
 ## Tanks system description
-![Tanks automaton](https://github.com/NicolaDes/ariadneExample/blob/aziz/.images/scotland_issue/system.png)
+![System](https://github.com/NicolaDes/ariadneExample/blob/master/.images/scotland_issue/scotland_issue_.png)
 
 ## Controller description
-![Controller automaton](https://github.com/NicolaDes/ariadneExample/blob/aziz/.images/scotland_issue/controller.png)
+![Controller](https://github.com/NicolaDes/ariadneExample/blob/master/.images/scotland_issue/scotland_issue_controller.png)
