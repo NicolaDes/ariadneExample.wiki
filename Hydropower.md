@@ -15,8 +15,8 @@ Image taken from [here](https://commons.wikimedia.org/wiki/File:Hydroelectric_da
 ### Dig and mill description
 ![Dig and mill](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/hydropower.png)
  where
-- *alpha* is the outlet section area
-- *beta* is the input section area
+- *alpha* is the input section area of energy tank
+- *beta* is the outlet section area of energy tank
 - *psi* is a costant calculated following the famous relation formula: [psi = rho * eta * h * g](https://en.wikipedia.org/wiki/Hydropower)
 ### City Description linear
 ![City automaton](https://github.com/NicolaDes/ariadneExample/blob/master/.images/hydropower/hydropower_city.png)
