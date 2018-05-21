@@ -21,7 +21,7 @@ This location represent the dynamics of the lock. It is constructed with a pump 
 Secondly has a  small output to empty the lock and be ready for the next boat.
 
 
-![Image of tank model](https://github.com/NicolaDes/ariadneExample/blob/master/.images/lock_system/lock_system.png)
+![Image of tank model](https://github.com/NicolaDes/ariadneExample/blob/master/.images/lock_system/lock.png)
 
 This is the control model that has to deal with the valve so can pump the water to increase the water level.
 This controller has been built with a proportional controller.
