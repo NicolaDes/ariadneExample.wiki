@@ -1,5 +1,5 @@
 # Crazy river
-A pool in a water park is modeled. The model is referred to [crazy river](http://www.canevaworld.it/) aquatic pool.
+A pool in a water park is modeled. The model is referred to crazy river aquatic pool.
 The aim is to check the constraint and how the system behaves nearby close to limit constraints.
 The real system has a lot of tanks, thus we simplified the automaton wich describe the system  with 4 (crazy river).
 ### Tanks:
